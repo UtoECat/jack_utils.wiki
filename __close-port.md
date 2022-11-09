@@ -1,0 +1,1 @@
+The JackUtils API creates a port named __close that is inaccessible to the current client. When connecting any other port to it, the client will be stopped. This functionality is quite convenient, but if for some reason it makes it inconvenient for you to use JackUtilsAPI, I will deal with the optional disabling of this feature :)
